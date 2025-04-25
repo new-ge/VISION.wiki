@@ -16,7 +16,7 @@ O processo ETL deste projeto tem como finalidade extrair dados da API da platafo
 
 ## 📌 Fontes de Dados (Extract)
 
-<detail>
+<details>
 
 Fonte: API oficial do [Taiga](https://taiga.io/)
 
@@ -34,37 +34,143 @@ Usuários e seus papéis
 
 Sprints e datas
 
-Frequência da extração: (Você pode definir: diária, em tempo real, etc.)
+Frequência da extração: 
 
-Autenticação: Token OAuth2 ou API Key (Você precisa inserir como está autenticando.)
-</detail>
+Autenticação: API Key 
+
+</details>
 
 ## 📌 Transformações (Transform)
-- Limpeza:
-- Conversões:
-- Regras aplicadas:
-- Enriquecimento:
+<details>
+
+Transformações aplicadas aos dados extraídos:
+
+Conversão de datas e timestamps
+
+Cálculo do tempo médio de execução dos cards
+
+Identificação de retrabalho (cards movidos de “feito” para estados anteriores)
+
+Categorização por etiquetas
+
+Mapeamento de usuários com papéis e permissões
+
+Agregações por período (cards criados/finalizados por semana, mês, etc.)
+
+</details>
 
 ## 📌 Carga dos Dados (Load)
-- Destino final:
-- Tipo de carga:
-- Estratégia de armazenamento:
+
+<details>
+
+Destino: Banco de Dados relacional ou dimensional
+
+(Você pode usar PostgreSQL, MySQL, SQLite, etc.)
+
+Modelo de dados:
+
+Fato: Ações/Tarefas
+
+Dimensões: Usuário, Tempo, Status, Etiqueta
+
+Estratégia de carga: Incremental ou substituição total ?***********************
+
+Ferramentas: 
+
+</details>
 
 ## 📌 Ferramentas e Tecnologias Utilizadas
-- Linguagens:
-- Bibliotecas:
-- Plataformas e serviços:
+
+<details>
+Linguagens: Java, SQL
+
+Bibliotecas:  datetime, json
+
+Banco de Dados: PostegreSQL
+
+API: 
+
+Dashboard: React
+
+Outros:
+
+DevOps: Jira + GitHub, Docker, CI/CD
+
+</details>
 
 ## 📌 Diagrama do Fluxo ETL
-> Insira aqui um diagrama (imagem ou link).  
-> Exemplo: `Fonte ➝ Transformação ➝ Banco de Dados`
+
+<details>
+
+<h2 align="center">🔄 Fluxo do Processo ETL</h2>
+
+<table>
+  <tr>
+    <td valign="top">
+      <pre>
+          ┌────────────────────────────────┐
+          │        📥 API Taiga            │
+          └────────────────────────────────┘
+                         ↓
+          ┌────────────────────────────────┐
+          │ ☕ Extração com Java (REST)    │
+          └────────────────────────────────┘
+                         ↓
+          ┌────────────────────────────────┐
+          │ 🔧 Transformação com Java      │
+          └────────────────────────────────┘
+                         ↓
+          ┌────────────────────────────────┐
+          │ 💾 Carga no Banco de Dados    │
+          └────────────────────────────────┘
+                         ↓
+          ┌────────────────────────────────┐
+          │ 📊 Dashboard + API REST (Java) │
+          └────────────────────────────────┘
+      </pre>
+    </td>
+    <td valign="top">
+      <table border="1" cellpadding="10">
+        <tr>
+          <th>Etapa</th>
+          <th>Descrição</th>
+        </tr>
+        <tr>
+          <td>📥 <strong>API Taiga</strong></td>
+          <td>Fonte de dados com informações dos projetos Kanban</td>
+        </tr>
+        <tr>
+          <td>☕ <strong>Extração com Java</strong></td>
+          <td>Uso de Java para consumir dados via REST</td>
+        </tr>
+        <tr>
+          <td>🔧 <strong>Transformação com Java</strong></td>
+          <td>Tratamento, cálculos e estruturação de dados</td>
+        </tr>
+        <tr>
+          <td>💾 <strong>Carga no Banco</strong></td>
+          <td>Armazenamento em banco de dados relacional ou dimensional</td>
+        </tr>
+        <tr>
+          <td>📊 <strong>Dashboard + API REST</strong></td>
+          <td>Exibição dos indicadores e integração com sistemas externos</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ## 📌 Agendamento e Automatização
-- Frequência:
-- Ferramenta usada para agendamento:
+Frequência de execução: 
+
+Ferramenta: 
+
+Logs e monitoramento: 
 
 ## 📌 Problemas Encontrados e Decisões Tomadas
-> Liste os principais desafios técnicos e como foram solucionados.
+
 
 ---
 

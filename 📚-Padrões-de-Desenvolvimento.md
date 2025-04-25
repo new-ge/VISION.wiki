@@ -2,16 +2,15 @@ Este documento descreve os **padrões de desenvolvimento** adotados pelo grupo *
 
 ## 📚 Sumário
 
-- [Nomenclatura de Branches](#nomenclatura-de-branches)
-- [Padrões de Commit](#padrões-de-commit)
 - [Estratégia de Branch](#estrategia-de-branch)
+- [Padrões de Commit](#padrões-de-commit)
 - [Code Review (Revisão de Código)](#code-review-revisão-de-código)
 - [Definition of Done (DoD)](#definition-of-done-dod)
 - [Definition of Ready (DoR)](#definition-of-ready-dor)
 - [Ferramentas e Tecnologias](#ferramentas-e-tecnologias)
 
 
-## Nomenclatura de Branches
+## Estratégia de Branch
 <details>
 
 ### 🎯 Objetivo
@@ -24,7 +23,7 @@ As branches do projeto **Vision** são geradas automaticamente a partir das tare
 ### 🔁 Exemplo de branch gerada automaticamente
 
 ```bash
-feature/VSN-123-implement-login
+VSN-123
 ```
 
 </details>
@@ -75,8 +74,6 @@ VSN-(nº da branch) - tipo: <mensagem>
 | `misc`     | Outras alterações não cobertas pelas categorias acima      |
 
 </details>
-
-## Estratégia de Branch
 
 ## Code Review (Revisão de Código)
 <details>

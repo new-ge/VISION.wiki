@@ -4,6 +4,7 @@ Este documento descreve os **padrões de desenvolvimento** adotados pelo grupo *
 
 - [Nomenclatura de Branches](#nomenclatura-de-branches)
 - [Padrões de Commit](#padrões-de-commit)
+- [Estratégia de Branch](#estrategia-de-branch)
 - [Code Review (Revisão de Código)](#code-review-revisão-de-código)
 - [Definition of Done (DoD)](#definition-of-done-dod)
 - [Definition of Ready (DoR)](#definition-of-ready-dor)
@@ -75,6 +76,7 @@ VSN-(nº da branch) - tipo: <mensagem>
 
 </details>
 
+## Estratégia de Branch
 
 ## Code Review (Revisão de Código)
 <details>

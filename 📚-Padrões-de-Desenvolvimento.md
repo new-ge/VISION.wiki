@@ -131,93 +131,30 @@ VSN-98: A branch de origem, que neste caso é a VSN-98, corresponde à tarefa ou
 
 ### 🟢 DoR por Requisito
 
-- **Cálculo de dados por etiqueta**:  
-  - **Spring Boot** para cálculo de dados por etiqueta.  
-  - **PrimeVue PieChart** para exibição gráfica.
+## Requisitos por Funcionalidade
 
-- **Consulta por período**:  
-  - **Spring Boot** para consulta por período.  
-  - **PrimeVue LineChart** para exibição gráfica.  
-  - **Day.js** para formatação de datas.
+| Funcionalidade                           | **Spring Boot** | **PrimeVue PieChart** | **PrimeVue LineChart** | **PrimeVue BarChart** | **Day.js** | **Spring Security** | **PrimeVue DataTable** | **PrimeVue Badge** | **PrimeVue MultiSelect** | **PrimeVue Dropdown** | **PrimeVue Chart** |
+|-------------------------------------------|-----------------|-----------------------|------------------------|-----------------------|------------|---------------------|------------------------|--------------------|------------------------|-----------------------|--------------------|
+| **Cálculo de dados por etiqueta**         | ✅               | ✅                    |                        |                       |            |                     |                        |                    |                        |                       |                    |
+| **Consulta por período**                  | ✅               |                       | ✅                     |                       | ✅         |                     |                        |                    |                        |                       |                    |
+| **Cálculo por período**                   | ✅               |                       |                        | ✅                    | ✅         |                     |                        |                    |                        |                       |                    |
+| **Cálculo por status**                    | ✅               | ✅                    |                        |                       |            |                     |                        |                    |                        |                       |                    |
+| **Cálculo de tempo médio**                | ✅               |                       | ✅                     |                       | ✅         |                     |                        |                    |                        |                       |                    |
+| **Consulta de retrabalho por operador**  | ✅               |                       |                        |                       |            |                     | ✅                     | ✅                 |                        |                       |                    |
+| **Cálculo por status (novamente)**        | ✅               | ✅                    |                        |                       |            |                     |                        |                    |                        |                       |                    |
+| **Cálculo de tempo médio (novamente)**    | ✅               |                       | ✅                     |                       | ✅         |                     |                        |                    |                        |                       |                    |
+| **Consulta de dados por colaborador**     | ✅               |                       |                        |                       |            |                     | ✅                     |                    | ✅                     |                       |                    |
+| **Cálculo de retrabalho**                 | ✅               |                       |                        | ✅                    |            |                     |                        |                    |                        |                       |                    |
+| **Consulta específica por time**          | ✅               |                       |                        | ✅                    |            |                     |                        |                    | ✅                     |                       |                    |
+| **Consulta de retrabalho por projeto**   | ✅               |                       |                        |                       |            |                     | ✅                     | ✅                 |                        |                       |                    |
+| **Controle de acesso**                   | ✅               |                       |                        |                       |            | ✅                   | ✅                     |                    |                        |                       |                    |
+| **Autenticação**                          | ✅               |                       |                        |                       |            | ✅                   |                        |                    |                        |                       |                    |
+| **Lógica de negócio e controle de acesso**| ✅               |                       |                        |                       |            | ✅                   | ✅                     |                    | ✅                     |                       |                    |
+| **Integração com sistemas externos**     | ✅               |                       |                        |                       |            |                     |                        |                    |                        |                       | ✅                 |
+| **Cálculo e agregação de dados**          | ✅               | ✅                    |                        |                       |            |                     |                        |                    |                        |                       |                    |
+| **Cálculo por período (novamente)**       | ✅               |                       | ✅                     |                       | ✅         |                     |                        |                    |                        |                       |                    |
+| **Cálculo por período (finalmente)**      | ✅               |                       |                        | ✅                    | ✅         |                     |                        |                    |                        |                       |                    |
 
-- **Cálculo por período**:  
-  - **Spring Boot** para cálculo por período.  
-  - **PrimeVue BarChart** para exibição em barras.  
-  - **Day.js** para formatação de datas.
-
-- **Cálculo por status**:  
-  - **Spring Boot** para cálculo por status.  
-  - **PrimeVue PieChart** para exibição por status.
-
-- **Cálculo de tempo médio**:  
-  - **Spring Boot** para cálculo de tempo médio.  
-  - **PrimeVue LineChart** para exibição em linha.  
-  - **Day.js** para cálculo de intervalos.
-
-- **Consulta de retrabalho por operador**:  
-  - **Spring Boot** para consulta de retrabalho por operador.  
-  - **PrimeVue Badge** para marcação visual.  
-  - **PrimeVue DataTable** para listagem.
-
-- **Cálculo por status (novamente)**:  
-  - **Spring Boot** para cálculo por status.  
-  - **PrimeVue PieChart** para exibição por status.
-
-- **Cálculo de tempo médio (novamente)**:  
-  - **Spring Boot** para cálculo de tempo médio.  
-  - **PrimeVue LineChart** para exibição de tendências.  
-  - **Day.js** para cálculo de intervalos.
-
-- **Consulta de dados por colaborador**:  
-  - **Spring Boot** para consulta de dados por colaborador.  
-  - **PrimeVue DataTable** para exibição em tabela.  
-  - **PrimeVue Filter** para filtro por colaborador.
-
-- **Cálculo de retrabalho**:  
-  - **Spring Boot** para cálculo de retrabalho.  
-  - **PrimeVue BarChart** para exibição em gráfico de barras.
-
-- **Consulta específica por time**:  
-  - **Spring Boot** para consulta específica por time.  
-  - **PrimeVue MultiSelect** para seleção de equipes.  
-  - **PrimeVue LineChart** para gráficos de desempenho.
-
-- **Consulta de retrabalho por projeto**:  
-  - **Spring Boot** para consulta de retrabalho por projeto.  
-  - **PrimeVue DataTable** para exibição em tabela.  
-  - **PrimeVue Badge** para sinalização de retrabalho.
-
-- **Controle de acesso**:  
-  - **Spring Security** para controle de acesso.  
-  - **Banco de dados relacional (MySQL ou PostgreSQL)** para armazenar permissões.  
-  - **PrimeVue DataTable** para listar e editar usuários.
-
-- **Autenticação**:  
-  - **Spring Security** para a autenticação.
-
-- **Lógica de negócio e controle de acesso**:  
-  - **Spring Boot** para lógica de negócio.  
-  - **Banco de dados relacional com chave de unicidade** para controle de acesso.  
-  - **PrimeVue Dropdown** para seleção de gestor.
-
-- **Integração com sistemas externos**:  
-  - **Spring Boot** para API de dados.  
-  - **PrimeVue Chart** para gráficos interativos.  
-  - Integração com sistemas externos (**Trello**, **Jira**) via **REST API**.
-
-- **Cálculo e agregação de dados**:  
-  - **Spring Boot** para cálculo e agregação de dados.  
-  - **PrimeVue PieChart** para exibição de dados por etiqueta.
-
-- **Cálculo por período (novamente)**:  
-  - **Spring Boot** para cálculo por período.  
-  - **PrimeVue LineChart** para exibir a evolução temporal.  
-  - **Day.js** para formatação de datas.
-
-- **Cálculo por período (finalmente)**:  
-  - **Spring Boot** para cálculo por período.  
-  - **PrimeVue BarChart** para exibição em barras.  
-  - **Day.js** para formatação de datas.
 
 
 </details>

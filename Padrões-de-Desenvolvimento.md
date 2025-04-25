@@ -9,9 +9,9 @@ Este documento descreve os **padrões de desenvolvimento** adotados pelo grupo *
 - [Nomenclatura de Branches](#nomenclatura-de-branches)
 - [Padrões de Commit](#padrões-de-commit)
 - [Code Review (Revisão de Código)](#code-review-revisão-de-código)
-- [Definition of Done (DoD)](#✔️-definition-of-done-dod)
-- [Definition of Ready (DoR)](#🟢-definition-of-ready-dor)
-- [Ferramentas Utilizadas](#🛠️-ferramentas-utilizadas)
+- [Definition of Done (DoD)](#definition-of-done-dod)
+- [Definition of Ready (DoR)](#definition-of-ready-dor)
+- [Ferramentas e Tecnologias](#ferramentas-e-tecnologias)
 
 
 ## Nomenclatura de Branches
@@ -122,12 +122,12 @@ VSN-98: A branch de origem, que neste caso é a VSN-98, corresponde à tarefa ou
 
 </details>
 
-## ✔️ Definition of Done (DoD)
+## Definition of Done (DoD)
 <details>
 
 </details>
 
-## 🟢 Definition of Ready (DoR)
+## Definition of Ready (DoR)
 <details>
 
 ### 🎯 Objetivo
@@ -226,12 +226,14 @@ VSN-98: A branch de origem, que neste caso é a VSN-98, corresponde à tarefa ou
 
 </details>
 
-## Ferramentas Utilizadas
+## Ferramentas e Tecnologias
 
 <details>
 
-## 1. Gestão de Projetos
+## 1. Gestão do Projeto
 <details>
+
+### 🎯 Objetivo
 A gestão do nosso projeto é uma parte fundamental para o sucesso do desenvolvimento e, para isso, utilizamos ferramentas de monitoramento e comunicação que nos ajudam a manter todos alinhados e organizados.
 
 ### 📊 Monitoramento de Tarefas
@@ -255,6 +257,7 @@ As reuniões de alinhamento e discussões mais técnicas são realizadas pelo Mi
 
 <details>
 
+### 🎯 Objetivo
 Para o desenvolvimento do **back-end** da ferramenta **Vision**, seguimos práticas modernas e eficientes, adotando tecnologias que garantem a performance, segurança e escalabilidade do sistema.
 
 ### 🖥️ Ferramentas e Tecnologias
@@ -280,6 +283,7 @@ Para o desenvolvimento do **back-end** da ferramenta **Vision**, seguimos práti
 
 <details>
 
+### 🎯 Objetivo
 O desenvolvimento do **front-end** da ferramenta **Vision** visa oferecer uma interface intuitiva e responsiva, com foco na experiência do usuário. Utilizamos tecnologias modernas que garantem a interatividade da plataforma e sua integração com o back-end.
 
 ### 🖥️ Ferramentas e Tecnologias

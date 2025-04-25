@@ -1,5 +1,3 @@
-## Introdução
-
 Este documento descreve os **padrões de desenvolvimento** adotados pelo grupo **New Generation** para o projeto **Vision**, uma ferramenta de visualização de indicadores integrada ao sistema **Taiga**, voltada para a gestão de projetos. Os padrões aqui definidos têm como objetivo garantir a qualidade, consistência e organização do código, além de facilitar a colaboração entre os membros da equipe. Seguir essas diretrizes é essencial para o bom andamento do projeto e para que possamos garantir a excelência na entrega das soluções.
 
 ## 📚 Sumário

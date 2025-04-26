@@ -43,6 +43,9 @@ Autenticação: API Key
 ## 📌 Transformações (Transform)
 <details>
 
+
+***** Disponibilizar as regras de transformação.
+
 Transformações aplicadas aos dados extraídos:
 
 Conversão de datas e timestamps

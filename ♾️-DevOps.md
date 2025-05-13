@@ -114,36 +114,37 @@ Se você tiver qualquer dúvida ou quiser mais detalhes sobre o Requirement Trac
 
 </details>
 
+# 🧊 Database Management (DevOps) 
+
+<details>
+
+
+## 📑 Sumário
+
+1. 📋 [Como funciona o Database Management (Banco de Dados) em DevOps?](#como-funciona-o-Database-Management-(Banco-de-Dados)-em-DevOps)
+2. ⚙️ [Como é Implementado no Nosso Projeto?](#como-é-implementado-no-nosso-projeto)
+3. 🛠️ [Ferramentas Utilizadas](#ferramentas-utilizadas)
+4. 🧱 [Estrutura de Versionamento]()
+5. 🚧 [XXXDescrever](#XXXDescrever)
 
 
 
+## 📋 Como funciona o Database Management (Banco de Dados) em DevOps?
 
 
 
+## ⚙️ Como é implementado no nosso projeto?
 
 
 
+## 🛠️Ferramentas Utilizadas
 
 
 
+## 🧱 Estrutura de Versionamento
+Os scripts de migração estão localizados em:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 🚧 XXXDescrever
 

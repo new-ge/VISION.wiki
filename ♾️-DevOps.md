@@ -145,11 +145,14 @@ Se resumo em:
 
 
 
-### Implementação e Versionamento
+### Implementação e alteração nas versões
 
-* Sprint 1
-* Sprint 2
-* Sprint 3
+* Sprint 1: iniciamos com MySQL mas devido a incompatibilidade com o SonarQube, houve a necessidade de alterar e considerar o PostgreeSQL para o desenvolvimento do projeto.
+
+
+* Sprint 2: Sem alterações significativas, apenas inclusões no Script (definido anteriormente na Sprint 1);
+
+* Sprint 3: Alteração de senha para manter a segurança do nosso Banco de Dados.
 
 
 ### Desafios e Soluções

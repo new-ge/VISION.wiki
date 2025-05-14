@@ -130,10 +130,30 @@ Se você tiver qualquer dúvida ou quiser mais detalhes sobre o Requirement Trac
 
 
 ## 📋 Como funciona o Database Management (Banco de Dados) em DevOps?
-
+Se trata da aplicação de um conjunto de práticas, ferramentas e processos que integram o gerenciamento de banco de dados ao fluxo do DevOps. 
+Se resumo em:
+* Controle de versão de esquemas e scripts SQL;
+* Automatização de criação, alteração e versionamento do banco;
+* Testes automatizados com base em dados e scripts;
+* Migrações seguras e consistentes em todos os ambientes (dev, QA, prod)
 
 
 ## ⚙️ Como é implementado no nosso projeto?
+
+### Objetivo no projeto
+
+
+
+
+### Implementação e Versionamento
+
+* Sprint 1
+* Sprint 2
+* Sprint 3
+
+
+### Desafios e Soluções
+
 
 
 

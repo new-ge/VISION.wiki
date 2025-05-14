@@ -162,6 +162,12 @@ Se resumo em:
 
 ## 🛠️Ferramentas Utilizadas
 
+- Linguagens: Java, SQL
+- Bibliotecas: datetime, json
+- Banco de Dados: PostegreSQL
+- API:API REST TAIGA
+- Dashboard: React
+- DevOps: Jira + GitHub, Docker, CI/CD
 
 
 ## 🧱 Estrutura de Versionamento

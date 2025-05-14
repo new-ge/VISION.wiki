@@ -145,7 +145,7 @@ Se resumo em:
 
 
 
-### Implementação e alteração nas versões
+### Principais alterações
 
 * Sprint 1: iniciamos com MySQL mas devido a incompatibilidade com o SonarQube, houve a necessidade de alterar e considerar o PostgreeSQL para o desenvolvimento do projeto.
 
@@ -165,6 +165,26 @@ Se resumo em:
 
 
 ## 🧱 Estrutura de Versionamento
+
+### Versão 1 
+
+- Diagrama Estrela
+- Script SQL
+- [Back-End](https://github.com/new-ge/API_5SEM_BACK-END/releases/tag/release-1)
+- [Front-End](https://github.com/new-ge/API_5SEM_FRONT-END/releases/tag/Release-1)
+
+
+
+### Versão 2 
+
+- Diagrama Estrela
+- Script SQL
+- [Back-End](https://github.com/new-ge/API_5SEM_BACK-END/releases/tag/release-2)
+- [Front-End](https://github.com/new-ge/API_5SEM_FRONT-END/releases/tag/Release-2)
+
+### Versão 3 
+
+
 Os scripts de migração estão localizados em:
 
 

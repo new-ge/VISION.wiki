@@ -314,3 +314,24 @@ Utilizamos Postman, SonarQube, JUnit, entre outras ferramentas.
 O QA trabalha junto do Dev e DevOps para garantir que o sistema funcione corretamente e com segurança antes de ser entregue ao usuário final.
 
 </details> 
+
+# Deploy Automático
+
+<details>
+ 
+### 1. O que é o Deploy Automático em DevOps e como funciona?
+
+Deploy automático é uma prática essencial em DevOps que consiste em disponibilizar automaticamente novas versões de um software em ambientes como desenvolvimento, homologação ou produção, sem necessidade de intervenção manual. Isso é possível graças a pipelines de automação que testam, validam e publicam o código continuamente.
+Essa abordagem garante que o software esteja sempre pronto para ser entregue, reduzindo significativamente conflitos entre funcionalidades e a ocorrência de bugs. Além disso, promove integração contínua entre os times e aumenta a confiabilidade e a velocidade das entregas.
+
+### 2. Como é Implementado no Nosso Projeto?
+
+Atualmente, ao final de cada sprint, realizamos a marcação de uma Tag no GitHub (um ponto específico e importante na linha do tempo do projeto), seguida da criação de uma Release, que representa a publicação formal daquela versão do software.
+Com a adoção de uma nova ferramenta integrada ao GitHub Actions, passaremos a automatizar esse processo. Essa integração permitirá a distribuição automática dos arquivos para os ambientes de Desenvolvimento e Produção, mantendo o projeto sempre atualizado e disponível enquanto estiver ativo. Esse fluxo torna o processo mais ágil, seguro e escalável.
+
+
+### 3. Ferramentas Utilizadas
+- Octopus Deploy;
+- Github Actions;
+
+</details>

@@ -201,6 +201,8 @@ Os scripts de migração estão localizados em:
 
 # 💯 Quality Assurance (DevOps)
 
+<details>
+
 ---
 
 ## ✅ O que é o Quality Assurance?

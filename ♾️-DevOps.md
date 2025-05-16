@@ -238,7 +238,7 @@ Verificamos se os requisitos da API estão claros, testáveis e completos.
 Realizamos testes nos endpoints (GET, POST, PUT, DELETE) com ferramentas como Postman para validar as respostas esperadas.
 
 **3. Testes Automatizados -**
-Utilizamos frameworks como JUnit (Java) ou pytest (Python) para garantir que as funcionalidades sigam funcionando mesmo após mudanças no código.
+Utilizamos frameworks como JUnit (Java) para garantir que as funcionalidades sigam funcionando mesmo após mudanças no código.
 
 **4. Integração com SonarQube -**
 A análise estática é feita para identificar problemas de segurança, bugs e manutenibilidade.
@@ -309,10 +309,8 @@ QA é a área que garante a qualidade do software.
 
 No projeto, QA atua desde o planejamento até os testes finais da API.
 
-Utilizamos Postman, SonarQube, JUnit/Pytest, entre outras ferramentas.
+Utilizamos Postman, SonarQube, JUnit, entre outras ferramentas.
 
 O QA trabalha junto do Dev e DevOps para garantir que o sistema funcione corretamente e com segurança antes de ser entregue ao usuário final.
-
-
 
 </details> 

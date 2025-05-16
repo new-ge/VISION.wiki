@@ -331,9 +331,9 @@ Com a adoção de uma nova ferramenta integrada ao GitHub Actions, passaremos a 
 #### Mudanças nas Sprints
 Sprint-1 - Fizemos manualmente todo deploy feito e disponibilizado para o público, feito a partir de uma release, sob nossa responsabilidade de versionar e consertar os conflitos que viriam de acordo com cada Pull Request.
 
-Sprint-2 - Implementamos um sistema que aprova Pull Requests automatizadamente, mas nada de fazer deploy para um sistema externo.
+Sprint-2 - Fizemos manualmente todo deploy feito e disponibilizado para o público, feito a partir de uma release, sob nossa responsabilidade de versionar e consertar os conflitos que viriam de acordo com cada Pull Request.
 
-Sprint-3 - Implementaremos o Octopus Deploy para conseguirmos um controle melhor de todas as versões e ter um histórico mais fácil de cada versão que existiu e cada mudança que foi feita no projeto.
+Sprint-3 - Implementaremos o Octopus Deploy para conseguirmos um controle melhor de todas as versões e ter um histórico mais fácil de cada versão que existiu e cada mudança que foi feita no projeto. Além de um sistema que automatizadamente passa pelo CI e aplica a mudança na branch correspondente.
 
 ### 3. Ferramentas Utilizadas
 - Octopus Deploy;

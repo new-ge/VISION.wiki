@@ -25,10 +25,55 @@ As branches do projeto **Vision** são geradas automaticamente a partir das tare
 ```bash
 VSN-123
 ```
+> O nome da branch corresponde diretamente ao identificador da tarefa no Jira.
+
+---
+
+## 🧱 Criação e Uso de Branches
+
+- Cada desenvolvedor trabalha em sua própria branch, criada automaticamente ou manualmente com base na tarefa do Jira.
+- As alterações devem ser **committed na própria branch de tarefa** (ex: `VSN-123`).
+- Ao finalizar a tarefa, o desenvolvedor deve abrir um **Pull Request (PR)** da sua branch para a branch da sprint atual.
+
+### 📌 Branch de destino dos PRs:
+
+```bash
+Sprint-[numero correspondente]
+```
+**Exemplo:**
+```bash
+Sprint-1
+```
+
+---
+
+## 🔁 Fluxo de Pull Request
+
+1. Verifique se sua branch está atualizada com a branch da sprint:
+
+```bash
+   git pull origin sprint-[número]
+```
+
+2. Crie o PR da sua branch (VSN-123) para a branch da sprint correspondente (sprint-25).
+
+3. Preencha o título e a descrição da PR com clareza, referenciando a tarefa no Jira.
+
+4. Aguarde a revisão e aprovação de pelo menos um membro da equipe antes de realizar o merge.
+
+
+## ✅ Boas Práticas
+- Faça commits pequenos, frequentes e com mensagens claras.
+
+- Nunca faça merge direto na branch da sprint — utilize Pull Requests.
+
+- Mantenha sua branch sincronizada com a branch da sprint para evitar conflitos.
+
+- Referencie o ticket Jira na descrição da PR sempre que possível.
 
 </details>
 
-
+---
 ## Padrões de Commit
 
 <details>

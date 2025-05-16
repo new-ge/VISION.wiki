@@ -1,7 +1,7 @@
 # Visão Geral
 Será adotada uma padronização para a implementação de testes unitários, com foco na validação segura e isolada da lógica de negócio das classes de Service, 
 seguindo práticas de TDD/BDD. No back-end, serão utilizados JUnit e Mockito; no front-end, o Vitest. 
-A documentação dos métodos será feita com Javadoc, e o SonarQube será empregado para garantir a qualidade do código. 
+O SonarQube será empregado para garantir a qualidade do código. 
 Todos os métodos relevantes deverão ter cobertura adequada de testes.
 
 # Implementação

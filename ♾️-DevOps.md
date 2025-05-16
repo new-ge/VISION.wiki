@@ -201,117 +201,114 @@ Os scripts de migração estão localizados em:
 
 # 💯 Quality Assurance (DevOps)
 
-<details>
+---
 
-## 📑 Sumário
+## ✅ O que é o Quality Assurance?
 
-1. [O que é o Quality Assurance?](#O-que-é-o-Quality-Assurance?)
-2. [Qual a diferença do Quality Assurance para o Scrum Master?](#Qual-a-diferença-do-Quality-Assurance-para-o-Scrum-Master?)
-3. [Como é Implementado no Nosso Projeto?](#Como-é-Implementado-no-Nosso-Projeto?)
-    1. [Revisão de Requisitos](#Revisão-de-Requisitos)
-    2. [Testes Manuais](#Testes-Manuais)
-    3. [Testes Automatizados](#Testes-Automatizados)
-    4. [Integração com SonarQube](#Integração-com-SonarQube)
-    5. [Integração com Dados Reais e Simulados](Integração-com-Dados-Reais-e-Simulados)
-4. [Fluxo de Trabalho do QA](#Fluxo-de-Trabalho-do-QA)
-5. [Ferramentas Utilizadas](#Ferramentas-Utilizadas)
-6. [Exemplo de Processo de QA](#Exemplo-de-Processo-de-QA)
-7. [Resumo](#Resumo)
+QA (Quality Assurance) é a área de DevOps responsável por garantir a qualidade do projeto — como o próprio nome diz.
 
-💯 Quality Assurance (DevOps)
+🔍 Isso inclui:
+- Prevenir bugs  
+- Validar requisitos  
+- Automatizar testes  
+- Analisar riscos  
+- Garantir que o produto final esteja funcionando corretamente antes de chegar ao usuário  
 
-### O que é o Quality Assurance?
+🧠 O papel do QA vai além de testar: ele **ajuda a garantir que o processo de desenvolvimento entregue valor com qualidade.**
 
-QA(Quality Assurance) é a área de DevOps responsável por garantir a qualidade do projeto como o próprio nome diz. Isso inclui prevenir bugs, validar requisitos, automatizar testes, analisar riscos e garantir que o produto final esteja funcionando corretamente antes de chegar ao usuário.
-O papel do QA vai além do testar, ele ajuda a garantir que o processo de desenvolvimento entregue valor com qualidade.
+---
 
-### Qual a diferença do Quality Assurance para o Scrum Master?
+## 🎯 Qual a diferença do Quality Assurance para o Scrum Master?
 
-O foco principal de cada papel no projeto é diferente, sendo o do QA garantir a qualidade técnica e funcional do software, enquanto o Scrum Master foca garante uma entrega ágil e de melhoria contínua. 
+A diferença está no foco de cada papel:
 
-### Como é Implementado no Nosso Projeto? 
+- **QA:** garante a **qualidade técnica e funcional** do software  
+- **Scrum Master:** garante uma **entrega ágil e de melhoria contínua**
 
-**1. Revisão de Requisitos -**
-Verificamos se os requisitos da API estão claros, testáveis e completos.
+---
 
-**2. Testes Manuais -**
-Realizamos testes nos endpoints (GET, POST, PUT, DELETE) com ferramentas como Postman para validar as respostas esperadas.
+## 🛠️ Como é Implementado no Nosso Projeto?
 
-**3. Testes Automatizados -**
-Utilizamos frameworks como JUnit (Java) para garantir que as funcionalidades sigam funcionando mesmo após mudanças no código.
+**1. 🔎 Revisão de Requisitos**  
+> Verificamos se os requisitos da API estão claros, testáveis e completos.
 
-**4. Integração com SonarQube -**
-A análise estática é feita para identificar problemas de segurança, bugs e manutenibilidade.
+**2. 🧪 Testes Manuais**  
+> Realizamos testes nos endpoints (GET, POST, PUT, DELETE) com ferramentas como **Postman** para validar as respostas esperadas.
 
-**5. Validação com Dados Reais e Simulados -**
-Testamos com cenários reais e dados inválidos para validar comportamento e tratamento de erros. (end2end, alertas...)
+**3. 🤖 Testes Automatizados**  
+> Utilizamos frameworks como **JUnit (Java)** para garantir que as funcionalidades sigam funcionando mesmo após mudanças no código.
 
-### Fluxo de Trabalho do QA?
+**4. 🧼 Integração com SonarQube**  
+> A análise estática é feita para identificar problemas de segurança, bugs e manutenibilidade.
 
-**Planejamento -**
-QA participa da definição dos critérios de aceite das funcionalidades.
+**5. 🧬 Validação com Dados Reais e Simulados**  
+> Testamos com cenários reais e dados inválidos para validar comportamento e tratamento de erros. *(end2end, alertas...)*
 
-**Desenvolvimento -**
-O Dev implementa e o QA acompanha, revisa e levanta pontos de melhoria.
+---
 
-**Criação de Casos de Teste -**
-O QA cria testes para cobrir os cenários principais e alternativos.
+## 🔄 Fluxo de Trabalho do QA
 
-**Execução de Testes -**
-Testes manuais e/ou automatizados são executados.
+**📌 Planejamento**  
+> QA participa da definição dos critérios de aceite das funcionalidades.
 
-**Relato de Bugs -**
-Caso um erro seja encontrado e enviado para correção.
+**🧑‍💻 Desenvolvimento**  
+> O Dev implementa e o QA acompanha, revisa e levanta pontos de melhoria.
 
-**Revalidação -**
-Após correção, o QA testa novamente para garantir que o problema foi resolvido.
+**📋 Criação de Casos de Teste**  
+> O QA cria testes para cobrir os cenários principais e alternativos.
 
-**Validação Final -**
-QA dá o "ok" para o deploy após todos os testes passarem.
+**▶️ Execução de Testes**  
+> Testes manuais e/ou automatizados são executados.
 
-### Ferramentas Utilizadas
+**🐞 Relato de Bugs**  
+> Caso um erro seja encontrado, ele é reportado para correção.
 
-**Postman**
-Testar endpoints da API manualmente
+**✅ Revalidação**  
+> Após correção, o QA testa novamente para garantir que o problema foi resolvido.
 
-**JUnit**
-Testes automatizados das funcionalidades
+**🚀 Validação Final**  
+> QA dá o "ok" para o deploy após todos os testes passarem.
 
-**SonarQube**
-Análise estática de código (bugs, duplicações, segurança, etc)
+---
 
-**Git/GitHub**
-Controle de versões e rastreio de bugs por meio de Issues/PRs
+## 🧰 Ferramentas Utilizadas
 
-### Exemplo de Processo de QA
+- **🧪 Postman** — Testar endpoints da API manualmente  
+- **📘 JUnit** — Testes automatizados das funcionalidades  
+- **🧠 SonarQube** — Análise estática de código (bugs, duplicações, segurança, etc)  
+- **🔁 Git/GitHub** — Controle de versões e rastreio de bugs por meio de Issues/PRs  
 
-**Feature:** Novo endpoint de cadastro de usuário
-1. QA revisa o requisito: 
+---
+
+## 🧾 Exemplo de Processo de QA
+
+**Feature:** *Novo endpoint de cadastro de usuário*
+
+1. QA revisa o requisito:  
 > o que o endpoint deve fazer, quais campos são obrigatórios, etc.
 
-2. QA testa via Postman o endpoint com:
+2. QA testa via Postman o endpoint com:  
+> ✔️ Dados válidos (espera-se sucesso)  
+> ❌ Dados inválidos (espera-se erro claro)
 
-> Dados válidos (espera-se sucesso)
+3. QA valida as mensagens de erro e status HTTP retornados:  
+> (ex: `400`, `201`, `500`)
 
-> Dados inválidos (espera-se erro claro)
-
-3. QA valida as mensagens de erro e status HTTP retornados 
-> (ex: 400, 201, 500)
-
-4. QA executa os testes automatizados (ou sugere criação se não existirem)
+4. QA executa os testes automatizados  
+> (ou sugere criação se não existirem)
 
 5. QA registra feedback em caso de inconsistência
 
 6. Após ajustes, QA aprova a entrega da feature
 
-### Resumo
-QA é a área que garante a qualidade do software.
+---
 
-No projeto, QA atua desde o planejamento até os testes finais da API.
+## 🧩 Resumo
 
-Utilizamos Postman, SonarQube, JUnit, entre outras ferramentas.
-
-O QA trabalha junto do Dev e DevOps para garantir que o sistema funcione corretamente e com segurança antes de ser entregue ao usuário final.
+- QA é a área que **garante a qualidade do software**.  
+- No projeto, QA atua **desde o planejamento até os testes finais da API**.  
+- Utilizamos **Postman, SonarQube, JUnit**, entre outras ferramentas.  
+- O QA trabalha junto com **Dev e DevOps** para garantir que o sistema funcione corretamente e com segurança antes de ser entregue ao usuário final.
 
 </details> 
 

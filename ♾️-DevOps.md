@@ -329,6 +329,13 @@ Essa abordagem garante que o software esteja sempre pronto para ser entregue, re
 Atualmente, ao final de cada sprint, realizamos a marcação de uma Tag no GitHub (um ponto específico e importante na linha do tempo do projeto), seguida da criação de uma Release, que representa a publicação formal daquela versão do software.
 Com a adoção de uma nova ferramenta integrada ao GitHub Actions, passaremos a automatizar esse processo. Essa integração permitirá a distribuição automática dos arquivos para os ambientes de Desenvolvimento e Produção, mantendo o projeto sempre atualizado e disponível enquanto estiver ativo. Esse fluxo torna o processo mais ágil, seguro e escalável.
 
+#### Mudanças nas Sprints
+Sprint-1 - Fizemos manualmente todo deploy feito e disponibilizado para o público, feito a partir de uma release, sob nossa responsabilidade de versionar e consertar os conflitos que viriam de acordo com cada Pull Request.
+
+Sprint-2 - Implementamos um sistema que aprova Pull Requests automatizadamente, mas nada de fazer deploy para um sistema externo.
+
+Sprint-3 - Implementaremos o Octopus Deploy para conseguirmos um controle melhor de todas as versões e ter um histórico mais fácil de cada versão que existiu e cada mudança que foi feita no projeto.
+
 ### 3. Ferramentas Utilizadas
 - Octopus Deploy;
 - Github Actions (em conjunto com o CI);

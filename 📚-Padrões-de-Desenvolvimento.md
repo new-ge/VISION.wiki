@@ -45,8 +45,6 @@ Sprint-[numero correspondente]
 Sprint-1
 ```
 
----
-
 ## 🔁 Fluxo de Pull Request
 
 1. Verifique se sua branch está atualizada com a branch da sprint:

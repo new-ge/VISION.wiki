@@ -315,7 +315,7 @@ O QA trabalha junto do Dev e DevOps para garantir que o sistema funcione correta
 
 </details> 
 
-# Deploy Automático
+# Deploy Automático (DevOps)
 
 <details>
  

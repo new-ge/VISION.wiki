@@ -1,4 +1,4 @@
-## ♾️ DevOps
+# ♾️ DevOps
 
 DevOps é uma prática que combina desenvolvimento de software (Dev) e operações de TI (Ops) para melhorar a colaboração e a eficiência entre essas duas áreas.
 O objetivo do DevOps é acelerar o ciclo de vida do desenvolvimento de software, desde a criação até a entrega, por meio de automação, integração contínua, entrega contínua e colaboração constante.

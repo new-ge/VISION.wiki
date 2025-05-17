@@ -5,7 +5,7 @@ O objetivo do DevOps é acelerar o ciclo de vida do desenvolvimento de software,
 A ideia central do DevOps é permitir que as equipes de desenvolvimento e operações trabalhem juntas de forma mais ágil, sem barreiras entre elas, para entregar software de alta qualidade de maneira mais rápida e eficiente. Ele também enfatiza o uso de ferramentas e processos automatizados para facilitar testes, deploys e monitoramento.
 Em resumo, DevOps busca quebrar silos organizacionais e criar uma cultura de colaboração que permita o lançamento contínuo e mais confiável de aplicações.
 
-DevOps é composto por Requirement Tracking (DevOps) no Projeto, Testes Unitários, Deploy Automático, Quality Assurance, Database Management e CI.
+DevOps é composto por Requirement Tracking (DevOps) no Projeto, Testes Unitários, Deploy Automático, Quality Assurance, Database Management, CI e Monitoramento.
 
 # Requirement Tracking (DevOps) no Projeto
 

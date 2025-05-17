@@ -18,7 +18,7 @@ A Vision foi pensada para diferentes níveis de acesso, garantindo que cada cola
 
 # Nome da Ferramenta
 
-## VISION
+**VISION**
 
 **V** - Visibilidade: Refere-se à capacidade da ferramenta de proporcionar uma visão clara e detalhada do desempenho dos projetos, garantindo que todas as métricas sejam facilmente acessíveis.
 

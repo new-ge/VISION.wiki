@@ -15,3 +15,19 @@ A Vision foi pensada para diferentes níveis de acesso, garantindo que cada cola
 
 > Este projeto é uma colaboração acadêmica com aplicação real no mercado, unindo teoria, prática e inovação.
 
+
+# Nome da Ferramenta
+
+## VISION
+
+**V** - Visibilidade: Refere-se à capacidade da ferramenta de proporcionar uma visão clara e detalhada do desempenho dos projetos, garantindo que todas as métricas sejam facilmente acessíveis.
+
+**I** - Indicadores: Representa os indicadores-chave de desempenho (KPIs) que a ferramenta coleta e exibe para ajudar na análise e gestão dos projetos.
+
+**S** - Sistemas: Refere-se aos sistemas ou metodologias utilizadas pela ferramenta para organizar, processar e apresentar dados de forma eficiente.
+
+**I** - Informações: Representa a maneira como a ferramenta transforma dados brutos em informações valiosas, facilitando a tomada de decisões estratégicas.
+
+**O** - Otimização: A ferramenta visa otimizar o uso de recursos, o tempo e a execução dos projetos, com base nos dados e insights gerados pelos indicadores.
+
+**N** - Navegação: A ferramenta facilita a navegação pelos dados e métricas do projeto, proporcionando uma jornada mais fluida e eficiente ao gestor.
